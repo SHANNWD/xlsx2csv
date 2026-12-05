@@ -2,8 +2,10 @@
 
 import io
 import pathlib
+import sys
 import unittest
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from xlsx2csv import Xlsx2csv, XlsxValueError
 
 
